@@ -1,109 +1,111 @@
-<!-- =========================== HEADER ANIMADO =========================== -->
+<!-- ============================================================
+     LUCAS FONTES · AI ENGINEER · CORPORATE PROFILE
+     Palette: Deep Blue (#0A2540) · Sky Blue (#1E88E5) · 
+              White (#FFFFFF) · Orange Accent (#FF6B1A)
+============================================================ -->
+
+<!-- =========================== HERO BANNER =========================== -->
 <div align="center">
 
-<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=6,11,20&height=240&section=header&text=Lucas%20Fontes&fontAlignY=35&fontSize=56&fontColor=ffffff&animation=twinkling&desc=AI%20Engineer%20Intern%20%40%20WPP%20%7C%20Marketdata&descAlignY=58&descSize=18" alt="header"/>
+<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:0A2540,50:1E88E5,100:FF6B1A&height=260&section=header&text=Lucas%20Fontes&fontAlignY=36&fontSize=60&fontColor=FFFFFF&desc=AI%20Engineer%20%7C%20LLMs%20%E2%80%A2%20RAG%20%E2%80%A2%20MCP%20%E2%80%A2%20Automation&descAlignY=58&descSize=18&animation=fadeIn" alt="header"/>
 
 <a href="https://git.io/typing-svg">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=24&duration=2800&pause=700&color=00D9FF&center=true&vCenter=true&width=950&lines=Hi+there!+I'm+Lucas+Fontes+%F0%9F%91%8B;AI+Engineer+Intern+%40+Marketdata+(WPP);Building+LLM+Agents+%26+RAG+Pipelines+%F0%9F%A4%96;Prompt+Engineering+%E2%80%A2+MCP+%E2%80%A2+Function+Calling;Turning+data+%26+automation+into+business+value+%F0%9F%9A%80" alt="Typing SVG"/>
+  <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=22&duration=3200&pause=900&color=1E88E5&center=true&vCenter=true&width=950&lines=AI+Engineer+Intern+%40+Marketdata+%E2%80%94+WPP+Enterprise+Solutions;Architecting+LLM+Agents+%26+RAG+Pipelines+at+Scale;Model+Context+Protocol+%E2%80%A2+Function+Calling+%E2%80%A2+Multi-Cloud;Delivering+AI+Products+from+Prototype+to+Production" alt="Typing SVG"/>
 </a>
 
 <br/><br/>
 
+<!-- Divider laranja corporativo -->
+<img src="https://user-images.githubusercontent.com/73097560/115834477-dbab4500-a447-11eb-908a-139a6edaec5c.gif" width="90%"/>
+
+<br/><br/>
+
+<!-- Social Row -->
 <a href="https://www.linkedin.com/in/lucasfontesAI/">
-  <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"/>
+  <img src="https://img.shields.io/badge/LINKEDIN-0A2540?style=for-the-badge&logo=linkedin&logoColor=FF6B1A&labelColor=0A2540" alt="LinkedIn"/>
 </a>
 <a href="mailto:seu-email@dominio.com">
-  <img src="https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Email"/>
+  <img src="https://img.shields.io/badge/EMAIL-0A2540?style=for-the-badge&logo=maildotru&logoColor=FF6B1A&labelColor=0A2540" alt="Email"/>
 </a>
 <a href="https://github.com/lucasfontesAI">
-  <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub"/>
+  <img src="https://img.shields.io/badge/GITHUB-0A2540?style=for-the-badge&logo=github&logoColor=FF6B1A&labelColor=0A2540" alt="GitHub"/>
 </a>
-<img src="https://komarev.com/ghpvc/?username=lucasfontesAI&label=Profile+Views&color=00D9FF&style=for-the-badge" alt="Profile views"/>
-<img src="https://img.shields.io/github/followers/lucasfontesAI?label=Followers&style=for-the-badge&color=00D9FF&labelColor=0D1117" alt="Followers"/>
+<img src="https://img.shields.io/badge/LOCATION-BRAZIL-0A2540?style=for-the-badge&logo=googlemaps&logoColor=FF6B1A&labelColor=0A2540" alt="Location"/>
+
+<br/><br/>
+
+<img src="https://komarev.com/ghpvc/?username=lucasfontesAI&label=PROFILE+VIEWS&color=FF6B1A&style=flat-square&labelColor=0A2540" alt="Profile views"/>
+<img src="https://img.shields.io/github/followers/lucasfontesAI?label=FOLLOWERS&style=flat-square&color=FF6B1A&labelColor=0A2540" alt="Followers"/>
+<img src="https://img.shields.io/badge/STATUS-OPEN%20TO%20COLLABORATE-FF6B1A?style=flat-square&labelColor=0A2540" alt="Status"/>
 
 </div>
 
 <br/>
 
-<!-- =========================== SOBRE MIM =========================== -->
-## <img src="https://media.giphy.com/media/hvRJCLFzcasrR4ia7z/giphy.gif" width="28"> Sobre mim
+<!-- =========================== EXECUTIVE SUMMARY =========================== -->
+<h2 align="left">
+  <img src="https://img.shields.io/badge/01-EXECUTIVE%20SUMMARY-FF6B1A?style=flat-square&labelColor=0A2540" alt="01"/>
+</h2>
 
-<img align="right" alt="AI coding" width="380" src="https://media.giphy.com/media/qgQUggAC3Pfv687qPC/giphy.gif"/>
-
-🤖 Sou **Lucas Fontes**, **AI Engineer Intern** na **Marketdata – WPP Enterprise Solutions**, onde ajudo a criar **soluções inovadoras de Inteligência Artificial** para desafios reais de negócio.
-
-🎓 Estudante de **Gestão da Tecnologia da Informação** na Universidade Paulista, com certificações **Google** e **Microsoft** em Data Analytics, Power BI e Machine Learning.
-
-🧠 Minha jornada no dia a dia envolve:
-- Desenvolver **Agentes & Workflows com LLMs** na plataforma **Dify AI**  
-- Construir **pipelines RAG** com embeddings e bases vetoriais  
-- Integrar agentes a sistemas externos via **APIs, Function Calling e MCP** (Salesforce, GCP, AWS)  
-- Fazer **QA de agentes**: qualidade de resposta, saídas estruturadas e custo (tokens)  
-- Participar do ciclo completo de produtos de IA — **do protótipo à entrega**
-
-💬 *"Transformar dados e automação em valor real para o negócio."*
-
-<br clear="right"/>
-
-```
-python
-class LucasFontes:
-def __init__(self):
-    self.name        = "Lucas Fontes"
-    self.role        = "AI Engineer Intern"
-    self.company     = "Marketdata • WPP Enterprise Solutions"
-    self.education   = "Gestão da TI • Universidade Paulista"
-    self.location    = "Brazil 🇧🇷"
-
-    self.focus       = ["LLM Agents", "RAG Pipelines", "MCP", "Prompt Engineering"]
-    self.stack       = ["Python", "SQL", "Power BI", "Dify AI"]
-    self.clouds      = ["GCP", "AWS", "Azure"]
-    self.platforms   = ["Salesforce"]
-    self.certs       = ["Google Data Analytics", "Microsoft Power BI", "Microsoft ML"]
-
-    self.currently   = "Shipping production-grade AI agents & workflows."
-
-def say_hi(self):
-    print("Thanks for dropping by — let's build something intelligent together! 🚀")
-
-me = LucasFontes()
-me.say_hi()
-```
+> **AI Engineer Intern** na **Marketdata — WPP Enterprise Solutions**, dedicado ao desenvolvimento de **soluções inovadoras em Inteligência Artificial**. Atuo na construção de **agentes autônomos**, **workflows com LLMs** e **pipelines RAG** aplicados a desafios reais de negócio, com integração a serviços de nuvem (**GCP, AWS**) e plataformas corporativas (**Salesforce**).
+>
+> Estudante de **Gestão da Tecnologia da Informação** na **Universidade Paulista**, com certificações **Google** e **Microsoft** em Data Analytics, Power BI e Machine Learning — consolidando um perfil técnico orientado a resultados e à geração de valor para o negócio.
 
 <br/>
 
-<!-- =========================== O QUE EU FAÇO =========================== -->
-## 🎯 O que eu faço no dia a dia
+<!-- =========================== CORE COMPETENCIES =========================== -->
+<h2 align="left">
+  <img src="https://img.shields.io/badge/02-CORE%20COMPETENCIES-FF6B1A?style=flat-square&labelColor=0A2540" alt="02"/>
+</h2>
 
-<table>
+<table width="100%">
   <tr>
-    <td width="50%" valign="top">
+    <td width="25%" align="center" valign="top">
+      <img src="https://img.icons8.com/fluency/64/artificial-intelligence.png" width="54"/><br/>
+      <b>AI AGENTS</b><br/>
+      <sub>LLM Orchestration<br/>Prompt Engineering<br/>Dify AI Workflows</sub>
+    </td>
+    <td width="25%" align="center" valign="top">
+      <img src="https://img.icons8.com/fluency/64/database.png" width="54"/><br/>
+      <b>RAG PIPELINES</b><br/>
+      <sub>Vector Databases<br/>Embeddings<br/>Retrieval Strategies</sub>
+    </td>
+    <td width="25%" align="center" valign="top">
+      <img src="https://img.icons8.com/fluency/64/api-settings.png" width="54"/><br/>
+      <b>INTEGRATIONS</b><br/>
+      <sub>MCP • Function Calling<br/>REST APIs<br/>Salesforce • GCP • AWS</sub>
+    </td>
+    <td width="25%" align="center" valign="top">
+      <img src="https://img.icons8.com/fluency/64/combo-chart.png" width="54"/><br/>
+      <b>DATA ANALYTICS</b><br/>
+      <sub>Python • SQL<br/>Power BI<br/>Automation</sub>
+    </td>
+  </tr>
+</table>
 
-### 🤖 AI Agents & Workflows
-- Engenharia de prompts e orquestração de fluxos no **Dify AI**
-- Agentes multi-step aplicados a projetos **reais de negócio**
-- **Function Calling** e integração com APIs externas
-- **MCP (Model Context Protocol)** conectando LLMs a dados corporativos
+<br/>
 
-### 📚 RAG & Vector Search
-- Pipelines **RAG** ponta a ponta
-- Chunking, embeddings e **bases vetoriais**
-- Estratégias de *retrieval* e *re-ranking*
-- Observabilidade de qualidade de resposta
+<!-- =========================== PROFESSIONAL EXPERIENCE =========================== -->
+<h2 align="left">
+  <img src="https://img.shields.io/badge/03-PROFESSIONAL%20EXPERIENCE-FF6B1A?style=flat-square&labelColor=0A2540" alt="03"/>
+</h2>
 
-</td>
-<td width="50%" valign="top">
+<table width="100%">
+  <tr>
+    <td width="20%" align="center" valign="middle">
+      <img src="https://img.shields.io/badge/WPP-0A2540?style=for-the-badge&logoColor=FF6B1A&labelColor=0A2540" alt="WPP"/>
+      <br/><br/>
+      <sub><b>Marketdata<br/>Enterprise Solutions</b></sub>
+    </td>
+    <td width="80%" valign="top">
 
-### 🔌 Integrações Corporativas
-- **Salesforce** · APIs REST · Cloud SDKs
-- Pipelines em **GCP** e **AWS**
-- Automações com **Python** para processos operacionais
+**AI Engineer Intern** · *Atual*
 
-### ✅ QA & Evaluation
-- Testes de qualidade de **agentes e workflows**
-- Validação de **saídas estruturadas** (JSON schemas)
-- Monitoramento de **custo por tokens**
-- Iteração contínua em prompts e fluxos
+- ⚡ Desenvolvo **Agentes e Workflows com LLMs** na plataforma **Dify AI**, aplicados a projetos reais de negócio — da **engenharia de prompts** à **orquestração do fluxo**.
+- 🔗 Construo **pipelines RAG** com **embeddings** e **bases vetoriais**, integrando agentes a sistemas externos via **APIs, Function Calling e MCP** (Salesforce, GCP, AWS).
+- ✅ Realizo **testes de QA** em agentes e workflows, avaliando **qualidade das respostas**, **saídas estruturadas** e **custo (tokens)** — ajustando prompts e fluxos com base nos resultados.
+- 🚀 Participo da **criação e lançamento de produtos de IA**, do protótipo à entrega, alinhando requisitos com os times e o cliente interno.
+- 🐍 Utilizo **Python** e **SQL** em automações e na análise de desempenho dos fluxos.
 
 </td>
   </tr>
@@ -112,85 +114,134 @@ me.say_hi()
 <br/>
 
 <!-- =========================== TECH STACK =========================== -->
-## 🛠️ Tech Stack
+<h2 align="left">
+  <img src="https://img.shields.io/badge/04-TECHNOLOGY%20STACK-FF6B1A?style=flat-square&labelColor=0A2540" alt="04"/>
+</h2>
+
+<table width="100%">
+<tr>
+<td width="50%" valign="top">
+
+### <img src="https://img.shields.io/badge/-AI%20%26%20LLM-FF6B1A?style=flat-square&labelColor=0A2540" alt="AI"/>
+
+![OpenAI](https://img.shields.io/badge/OpenAI-0A2540?style=for-the-badge&logo=openai&logoColor=FFFFFF)
+![Anthropic](https://img.shields.io/badge/Anthropic-0A2540?style=for-the-badge&logo=anthropic&logoColor=FFFFFF)
+![Dify AI](https://img.shields.io/badge/Dify%20AI-0A2540?style=for-the-badge&logoColor=FFFFFF)
+![LangChain](https://img.shields.io/badge/LangChain-0A2540?style=for-the-badge&logo=langchain&logoColor=FFFFFF)
+![Hugging Face](https://img.shields.io/badge/Hugging%20Face-0A2540?style=for-the-badge&logo=huggingface&logoColor=FFFFFF)
+![MCP](https://img.shields.io/badge/MCP-0A2540?style=for-the-badge&logoColor=FFFFFF)
+![RAG](https://img.shields.io/badge/RAG%20Pipelines-0A2540?style=for-the-badge&logoColor=FFFFFF)
+![Vector DB](https://img.shields.io/badge/Vector%20DB-0A2540?style=for-the-badge&logoColor=FFFFFF)
+
+### <img src="https://img.shields.io/badge/-LANGUAGES%20%26%20DATA-FF6B1A?style=flat-square&labelColor=0A2540" alt="Lang"/>
+
+![Python](https://img.shields.io/badge/Python-1E88E5?style=for-the-badge&logo=python&logoColor=FFFFFF)
+![SQL](https://img.shields.io/badge/SQL-1E88E5?style=for-the-badge&logo=postgresql&logoColor=FFFFFF)
+![Pandas](https://img.shields.io/badge/Pandas-1E88E5?style=for-the-badge&logo=pandas&logoColor=FFFFFF)
+![NumPy](https://img.shields.io/badge/NumPy-1E88E5?style=for-the-badge&logo=numpy&logoColor=FFFFFF)
+![Power BI](https://img.shields.io/badge/Power%20BI-1E88E5?style=for-the-badge&logo=powerbi&logoColor=FFFFFF)
+
+</td>
+<td width="50%" valign="top">
+
+### <img src="https://img.shields.io/badge/-CLOUD%20%26%20ENTERPRISE-FF6B1A?style=flat-square&labelColor=0A2540" alt="Cloud"/>
+
+![GCP](https://img.shields.io/badge/Google%20Cloud-0A2540?style=for-the-badge&logo=googlecloud&logoColor=FFFFFF)
+![AWS](https://img.shields.io/badge/AWS-0A2540?style=for-the-badge&logo=amazonaws&logoColor=FFFFFF)
+![Azure](https://img.shields.io/badge/Microsoft%20Azure-0A2540?style=for-the-badge&logo=microsoftazure&logoColor=FFFFFF)
+![Salesforce](https://img.shields.io/badge/Salesforce-0A2540?style=for-the-badge&logo=salesforce&logoColor=FFFFFF)
+
+### <img src="https://img.shields.io/badge/-TOOLS%20%26%20DEVOPS-FF6B1A?style=flat-square&labelColor=0A2540" alt="DevOps"/>
+
+![Git](https://img.shields.io/badge/Git-1E88E5?style=for-the-badge&logo=git&logoColor=FFFFFF)
+![GitHub](https://img.shields.io/badge/GitHub-1E88E5?style=for-the-badge&logo=github&logoColor=FFFFFF)
+![Docker](https://img.shields.io/badge/Docker-1E88E5?style=for-the-badge&logo=docker&logoColor=FFFFFF)
+![VS Code](https://img.shields.io/badge/VS%20Code-1E88E5?style=for-the-badge&logo=visualstudiocode&logoColor=FFFFFF)
+![Postman](https://img.shields.io/badge/Postman-1E88E5?style=for-the-badge&logo=postman&logoColor=FFFFFF)
+![Jupyter](https://img.shields.io/badge/Jupyter-1E88E5?style=for-the-badge&logo=jupyter&logoColor=FFFFFF)
+
+</td>
+</tr>
+</table>
+
+<br/>
+
+<!-- =========================== EDUCATION & CERTIFICATIONS =========================== -->
+<h2 align="left">
+  <img src="https://img.shields.io/badge/05-EDUCATION%20%26%20CERTIFICATIONS-FF6B1A?style=flat-square&labelColor=0A2540" alt="05"/>
+</h2>
+
+<table width="100%">
+  <thead>
+    <tr>
+      <th align="left">PROGRAMA</th>
+      <th align="left">INSTITUIÇÃO</th>
+      <th align="center">STATUS</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <td>🎓 Gestão da Tecnologia da Informação</td>
+      <td>Universidade Paulista (UNIP)</td>
+      <td align="center"><img src="https://img.shields.io/badge/IN%20PROGRESS-1E88E5?style=flat-square" alt="In Progress"/></td>
+    </tr>
+    <tr>
+      <td>📊 Google Data Analytics Professional Certificate</td>
+      <td>Google</td>
+      <td align="center"><img src="https://img.shields.io/badge/CERTIFIED-FF6B1A?style=flat-square" alt="Certified"/></td>
+    </tr>
+    <tr>
+      <td>📈 Power BI Data Analyst</td>
+      <td>Microsoft</td>
+      <td align="center"><img src="https://img.shields.io/badge/CERTIFIED-FF6B1A?style=flat-square" alt="Certified"/></td>
+    </tr>
+    <tr>
+      <td>🤖 Machine Learning Fundamentals</td>
+      <td>Microsoft</td>
+      <td align="center"><img src="https://img.shields.io/badge/CERTIFIED-FF6B1A?style=flat-square" alt="Certified"/></td>
+    </tr>
+  </tbody>
+</table>
+
+<br/>
+
+<!-- =========================== GITHUB METRICS =========================== -->
+<h2 align="left">
+  <img src="https://img.shields.io/badge/06-GITHUB%20METRICS-FF6B1A?style=flat-square&labelColor=0A2540" alt="06"/>
+</h2>
 
 <div align="center">
 
-### 🧠 AI / LLMs / Agents
-![OpenAI](https://img.shields.io/badge/OpenAI-412991?style=for-the-badge&logo=openai&logoColor=white)
-![Anthropic](https://img.shields.io/badge/Anthropic-191919?style=for-the-badge&logo=anthropic&logoColor=white)
-![Dify](https://img.shields.io/badge/Dify%20AI-1C64F2?style=for-the-badge&logo=data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAyNCAyNCI+PHBhdGggZmlsbD0iI2ZmZiIgZD0iTTEyIDJMMiAyMmgyMEwxMiAyeiIvPjwvc3ZnPg==&logoColor=white)
-![LangChain](https://img.shields.io/badge/LangChain-1C3C3C?style=for-the-badge&logo=langchain&logoColor=white)
-![Hugging Face](https://img.shields.io/badge/Hugging%20Face-FFD21E?style=for-the-badge&logo=huggingface&logoColor=black)
-![MCP](https://img.shields.io/badge/MCP-000000?style=for-the-badge&logo=modelcontextprotocol&logoColor=white)
-![RAG](https://img.shields.io/badge/RAG-FF6B6B?style=for-the-badge&logo=databricks&logoColor=white)
+<img height="180" src="https://github-readme-stats.vercel.app/api?username=lucasfontesAI&show_icons=true&hide_border=true&bg_color=0A2540&title_color=FF6B1A&icon_color=FF6B1A&text_color=FFFFFF&include_all_commits=true&count_private=true" alt="stats"/>
+<img height="180" src="https://github-readme-stats.vercel.app/api/top-langs/?username=lucasfontesAI&layout=compact&hide_border=true&bg_color=0A2540&title_color=FF6B1A&text_color=FFFFFF&langs_count=8" alt="top langs"/>
 
-### 💻 Languages & Data
-![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
-![SQL](https://img.shields.io/badge/SQL-4479A1?style=for-the-badge&logo=postgresql&logoColor=white)
-![Pandas](https://img.shields.io/badge/Pandas-150458?style=for-the-badge&logo=pandas&logoColor=white)
-![NumPy](https://img.shields.io/badge/NumPy-013243?style=for-the-badge&logo=numpy&logoColor=white)
-![Power BI](https://img.shields.io/badge/Power%20BI-F2C811?style=for-the-badge&logo=powerbi&logoColor=black)
+<br/><br/>
 
-### ☁️ Cloud & Enterprise Platforms
-![GCP](https://img.shields.io/badge/Google%20Cloud-4285F4?style=for-the-badge&logo=googlecloud&logoColor=white)
-![AWS](https://img.shields.io/badge/AWS-232F3E?style=for-the-badge&logo=amazonaws&logoColor=white)
-![Azure](https://img.shields.io/badge/Azure-0078D4?style=for-the-badge&logo=microsoftazure&logoColor=white)
-![Salesforce](https://img.shields.io/badge/Salesforce-00A1E0?style=for-the-badge&logo=salesforce&logoColor=white)
+<img src="https://streak-stats.demolab.com?user=lucasfontesAI&hide_border=true&background=0A2540&stroke=FF6B1A&ring=FF6B1A&fire=FF6B1A&currStreakLabel=FFFFFF&sideLabels=FFFFFF&dates=FFFFFF&currStreakNum=FFFFFF&sideNums=FFFFFF" alt="streak"/>
 
-### ⚙️ Tools & DevOps
-![Docker](https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white)
-![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
-![GitHub Actions](https://img.shields.io/badge/GitHub%20Actions-2088FF?style=for-the-badge&logo=githubactions&logoColor=white)
-![VS Code](https://img.shields.io/badge/VS%20Code-007ACC?style=for-the-badge&logo=visualstudiocode&logoColor=white)
-![Jupyter](https://img.shields.io/badge/Jupyter-F37626?style=for-the-badge&logo=jupyter&logoColor=white)
-![Postman](https://img.shields.io/badge/Postman-FF6C37?style=for-the-badge&logo=postman&logoColor=white)
+<br/><br/>
+
+<img width="98%" src="https://github-readme-activity-graph.vercel.app/graph?username=lucasfontesAI&hide_border=true&bg_color=0A2540&color=FF6B1A&line=1E88E5&point=FFFFFF&area=true&area_color=1E88E5&title_color=FF6B1A" alt="activity graph"/>
 
 </div>
 
 <br/>
 
-<!-- =========================== CERTIFICAÇÕES =========================== -->
-## 🎓 Formação & Certificações
+<!-- =========================== TROPHY WALL =========================== -->
+<h2 align="left">
+  <img src="https://img.shields.io/badge/07-ACHIEVEMENTS-FF6B1A?style=flat-square&labelColor=0A2540" alt="07"/>
+</h2>
 
 <div align="center">
-
-| 🏫 Formação | 🏢 Instituição | 📅 Status |
-|---|---|---|
-| Gestão da Tecnologia da Informação | Universidade Paulista | Em andamento |
-| Google Data Analytics | Google | ✅ |
-| Power BI Data Analyst | Microsoft | ✅ |
-| Machine Learning Fundamentals | Microsoft | ✅ |
-
+  <img src="https://github-profile-trophy.vercel.app/?username=lucasfontesAI&theme=nord&no-frame=true&no-bg=true&margin-w=6&column=7&title_color=FF6B1A&text_color=1E88E5" alt="trophies"/>
 </div>
 
 <br/>
 
-<!-- =========================== GITHUB STATS =========================== -->
-## 📊 GitHub Analytics
-
-<div align="center">
-
-<img height="180" src="https://github-readme-stats.vercel.app/api?username=lucasfontesAI&show_icons=true&theme=tokyonight&hide_border=true&bg_color=0D1117&title_color=00D9FF&icon_color=00D9FF&text_color=FFFFFF&include_all_commits=true&count_private=true" alt="stats"/>
-<img height="180" src="https://github-readme-stats.vercel.app/api/top-langs/?username=lucasfontesAI&layout=compact&theme=tokyonight&hide_border=true&bg_color=0D1117&title_color=00D9FF&text_color=FFFFFF&langs_count=8" alt="top langs"/>
-
-<img src="https://streak-stats.demolab.com?user=lucasfontesAI&theme=tokyonight&hide_border=true&background=0D1117&stroke=00D9FF&ring=00D9FF&fire=00D9FF&currStreakLabel=00D9FF" alt="streak"/>
-
-</div>
-
-<br/>
-
-<!-- =========================== TROFÉUS =========================== -->
-## 🏆 GitHub Trophies
-
-<div align="center">
-  <img src="https://github-profile-trophy.vercel.app/?username=lucasfontesAI&theme=tokyonight&no-frame=true&no-bg=true&margin-w=6&column=7" alt="trophies"/>
-</div>
-
-<br/>
-
-<!-- =========================== SNAKE =========================== -->
-## 🐍 Contribution Snake
+<!-- =========================== CONTRIBUTION SNAKE =========================== -->
+<h2 align="left">
+  <img src="https://img.shields.io/badge/08-CONTRIBUTION%20ACTIVITY-FF6B1A?style=flat-square&labelColor=0A2540" alt="08"/>
+</h2>
 
 <div align="center">
   <img src="https://raw.githubusercontent.com/lucasfontesAI/lucasfontesAI/output/github-contribution-grid-snake-dark.svg" alt="snake animation"/>
@@ -198,45 +249,58 @@ me.say_hi()
 
 <br/>
 
-<!-- =========================== ACTIVITY GRAPH =========================== -->
-## 📈 Activity Graph
+<!-- =========================== CONTACT CTA =========================== -->
+<h2 align="left">
+  <img src="https://img.shields.io/badge/09-LET'S%20CONNECT-FF6B1A?style=flat-square&labelColor=0A2540" alt="09"/>
+</h2>
 
-<div align="center">
-  <img width="100%" src="https://github-readme-activity-graph.vercel.app/graph?username=lucasfontesAI&theme=tokyo-night&hide_border=true&bg_color=0D1117&color=00D9FF&line=00D9FF&point=FFFFFF&area=true&area_color=00D9FF" alt="activity graph"/>
-</div>
+<table width="100%">
+  <tr>
+    <td width="60%" valign="middle">
 
-<br/>
+Estou sempre aberto a **colaborações, discussões técnicas e novas oportunidades** nas áreas de:
 
-<!-- =========================== QUOTE =========================== -->
-## 💭 Dev Quote
+- 🧠 **Inteligência Artificial Aplicada** — Agentes, LLMs, RAG, MCP
+- 🔌 **Automação & Integração de Sistemas** — APIs, Cloud, Salesforce
+- 📊 **Data Analytics & Business Intelligence** — Python, SQL, Power BI
 
-<div align="center">
-  <img src="https://quotes-github-readme.vercel.app/api?type=horizontal&theme=tokyonight" alt="quote"/>
-</div>
+Se você está construindo algo relevante nessas frentes, **vamos conversar**.
 
-<br/>
-
-<!-- =========================== CONEXÃO =========================== -->
-## 🤝 Vamos nos conectar?
-
-<div align="center">
-
-Se você curte **IA aplicada a negócios**, **LLMs**, **RAG**, **MCP** ou **automação com Python**, bora trocar ideia!  
-Estou sempre aberto a **colaborações, projetos e boas conversas sobre tecnologia**. ✨
-
-<br/>
+</td>
+<td width="40%" align="center" valign="middle">
 
 <a href="https://www.linkedin.com/in/lucasfontesAI/">
-  <img src="https://img.shields.io/badge/Conecte--se%20no%20LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn CTA"/>
+  <img src="https://img.shields.io/badge/CONNECT%20ON%20LINKEDIN-0A2540?style=for-the-badge&logo=linkedin&logoColor=FFFFFF&labelColor=FF6B1A" alt="LinkedIn CTA"/>
 </a>
 
-</div>
+<br/><br/>
+
+<a href="mailto:seu-email@dominio.com">
+  <img src="https://img.shields.io/badge/SEND%20A%20MESSAGE-0A2540?style=for-the-badge&logo=maildotru&logoColor=FFFFFF&labelColor=FF6B1A" alt="Email CTA"/>
+</a>
+
+</td>
+  </tr>
+</table>
 
 <br/>
 
 <!-- =========================== FOOTER =========================== -->
 <div align="center">
-  <img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=6,11,20&height=130&section=footer&text=Thanks%20for%20visiting!%20%F0%9F%9A%80&fontAlignY=70&fontSize=22&fontColor=ffffff&animation=twinkling" alt="footer"/>
+
+<img src="https://user-images.githubusercontent.com/73097560/115834477-dbab4500-a447-11eb-908a-139a6edaec5c.gif" width="90%"/>
+
+<br/><br/>
+
+<sub>
+  <b>Lucas Fontes</b> · AI Engineer Intern · Marketdata — WPP Enterprise Solutions<br/>
+  Crafted with precision · © 2026 · All rights reserved
+</sub>
+
+<br/><br/>
+
+<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:FF6B1A,50:1E88E5,100:0A2540&height=130&section=footer&animation=fadeIn" alt="footer"/>
+
 </div>
 ```
 `
