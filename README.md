@@ -16,15 +16,6 @@
 
 <img src="https://img.shields.io/badge/%40-MarketData%20%26%20Match%20%E2%80%94%20WPP%20Enterprise%20Solutions-0A2540?style=for-the-badge&labelColor=1E88E5&logoColor=FFFFFF" alt="Company"/>
 
-<br/><br/>
-
-<a href="https://www.linkedin.com/in/lucassfontesc">
-  <img src="https://img.shields.io/badge/LinkedIn-0A2540?style=for-the-badge&logo=linkedin&logoColor=FFFFFF" alt="LinkedIn"/>
-</a>
-<a href="mailto:lucas.caminha@marketdata.com.br">
-  <img src="https://img.shields.io/badge/Email-1E88E5?style=for-the-badge&logo=maildotru&logoColor=FFFFFF" alt="Email"/>
-</a>
-
 </div>
 
 <br/>
