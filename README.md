@@ -18,10 +18,10 @@
 
 <br/><br/>
 
-<a href="https://www.linkedin.com/in/lucasfontesAI/">
+<a href="https://www.linkedin.com/in/lucassfontesc">
   <img src="https://img.shields.io/badge/LinkedIn-0A2540?style=for-the-badge&logo=linkedin&logoColor=FFFFFF" alt="LinkedIn"/>
 </a>
-<a href="mailto:seu-email@dominio.com">
+<a href="mailto:lucas.caminha@marketdata.com.br">
   <img src="https://img.shields.io/badge/Email-1E88E5?style=for-the-badge&logo=maildotru&logoColor=FFFFFF" alt="Email"/>
 </a>
 
