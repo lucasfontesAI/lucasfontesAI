@@ -1,5 +1,5 @@
 <!-- ============================================================
-     LUCAS FONTES · AI ENGINEER
+     LUCAS FONTES CAMINHA · AI ENGINEER
      Palette: Deep Blue #0A2540 · Sky Blue #1E88E5 · White #FFFFFF
 ============================================================ -->
 
