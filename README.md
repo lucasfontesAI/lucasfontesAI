@@ -9,8 +9,12 @@
 <img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:0A2540,100:1E88E5&height=200&section=header&text=Lucas%20Fontes&fontAlignY=38&fontSize=54&fontColor=FFFFFF&desc=AI%20Engineer&descAlignY=62&descSize=18&animation=fadeIn" alt="header"/>
 
 <a href="https://git.io/typing-svg">
-  <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=500&size=20&duration=3200&pause=900&color=1E88E5&center=true&vCenter=true&width=800&lines=AI+Engineer+Intern+%40+Marketdata+%E2%80%94+WPP;LLMs+%E2%80%A2+RAG+%E2%80%A2+MCP+%E2%80%A2+Automation" alt="Typing SVG"/>
+  <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=500&size=20&duration=3200&pause=900&color=1E88E5&center=true&vCenter=true&width=850&lines=AI+Engineer+Intern;MarketData+%26+Match+%E2%80%94+WPP+Enterprise+Solutions;LLMs+%E2%80%A2+RAG+%E2%80%A2+MCP+%E2%80%A2+Automation" alt="Typing SVG"/>
 </a>
+
+<br/><br/>
+
+<img src="https://img.shields.io/badge/%40-MarketData%20%26%20Match%20%E2%80%94%20WPP%20Enterprise%20Solutions-0A2540?style=for-the-badge&labelColor=1E88E5&logoColor=FFFFFF" alt="Company"/>
 
 <br/><br/>
 
@@ -32,7 +36,7 @@
 ```
 yaml
 position: AI Engineer Intern
-company:  Marketdata — WPP Enterprise Solutions
+company:  MarketData & Match — WPP Enterprise Solutions
 focus:
 - LLM Agents & Workflows
 - RAG Pipelines
